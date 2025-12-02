@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ISRPO_Plesko_lab13", "ISRPO_Plesko_lab13\ISRPO_Plesko_lab13.csproj", "{956B2BDF-36ED-4731-88B4-71DB2E99F3C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "To-Do App", "To-Do App\To-Do App.csproj", "{27677B06-D3D1-4AD6-9323-C1288B2CC1FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HomeworkLab13", "HomeworkLab13\HomeworkLab13.csproj", "{4FE3F90E-26B8-4AA8-BE6C-A628EFF2BF3B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{956B2BDF-36ED-4731-88B4-71DB2E99F3C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{956B2BDF-36ED-4731-88B4-71DB2E99F3C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{956B2BDF-36ED-4731-88B4-71DB2E99F3C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{956B2BDF-36ED-4731-88B4-71DB2E99F3C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27677B06-D3D1-4AD6-9323-C1288B2CC1FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27677B06-D3D1-4AD6-9323-C1288B2CC1FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27677B06-D3D1-4AD6-9323-C1288B2CC1FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27677B06-D3D1-4AD6-9323-C1288B2CC1FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FE3F90E-26B8-4AA8-BE6C-A628EFF2BF3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FE3F90E-26B8-4AA8-BE6C-A628EFF2BF3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FE3F90E-26B8-4AA8-BE6C-A628EFF2BF3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FE3F90E-26B8-4AA8-BE6C-A628EFF2BF3B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5FB96B52-794C-4BC6-9E66-A9FB824BEF9E}
+	EndGlobalSection
+EndGlobal
